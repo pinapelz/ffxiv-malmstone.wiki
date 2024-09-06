@@ -3,6 +3,8 @@
 ```
 - Open Malmstone Calculator window
 
+---
+
 ```
 /pmalm <rank/next>
 ```
@@ -11,6 +13,7 @@
 
 Example: `/pmalm 25`
 
+---
 
 ```
 /pmalm <rank/next> <cc,fl,rw,all>
@@ -21,6 +24,8 @@ Example: `/pmalm 25`
 
 Example: `/pmalm 25 cc fl`
 - Shows number of matches of Crystalline Conflict and Frontlines left until Series Level 25 in chat
+
+---
 
 ```
 /pmalm config
