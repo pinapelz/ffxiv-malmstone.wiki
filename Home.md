@@ -6,3 +6,5 @@
 - Calculate PVP matches remaining until a target series level
 - Track your Frontline Losing Streak bonus
 - Receive toast/chat notifications about progress towards next Series Level after PVP matches
+
+[Frontline Losing Streak Bonus](https://github.com/pinapelz/ffxiv-malmstone/wiki/Frontline-Losing-Streak-Bonus)
