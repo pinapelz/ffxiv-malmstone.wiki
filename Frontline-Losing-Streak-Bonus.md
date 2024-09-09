@@ -1,3 +1,5 @@
+# This plugin does not take the bonus into consideration when calculating matches remaining BUT it has the ability to track this!
+
 **How does the losing bonus work?**
 
 - If you place 3rd twice in a row, you will receive a 10% reward increase in PvP EXP, Series EXP, and Wolf Marks
