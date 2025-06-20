@@ -14,11 +14,12 @@ i.e: Assuming you have no buffs active, and just placed first your previous matc
 
 ex1:
 3rd -> 3rd -> 1st
-- Your bonus increases from 0% to 10%, You get a 10% reward bonus on the 2nd match
-- You get a 10% reward bonus on the third match
-- Bonus resets to 0 due to placing first
+- First Match: 0% bonus (next match gets a 10% bonus)
+- Second Match: 10% bonus (next match gets a 20% bonus)
+- Third Match: 20% bonus (bonus resets, next match gets 0% bonus)
 
 ex2:
 3rd -> 2nd -> 3rd
-- Your bonus increases from 0% to 10%, You get a 10% reward bonus on the 2nd match
-
+- First Match: 0% bonus (next match gets a 10% bonus)
+- Second Match: 10% bonus (next match gets a 10% bonus)
+- Third Match: 10% bonus (next match gets a 20% bonus)
